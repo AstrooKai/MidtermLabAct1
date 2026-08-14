@@ -1,0 +1,11 @@
+section {
+    margin: 40px 0px;
+    padding: 20px;
+    border-bottom: 1px solid rgba(35, 35, 35, 0.5);
+}
+
+.card img {
+    height: 15rem !important;
+    width: auto;
+    object-fit: cover;
+}
